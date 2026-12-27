@@ -49,7 +49,7 @@ Configures object versioning for an S3 bucket. Versioning preserves all versions
 
 ```hcl
 module "bucket_versioning" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-versioning-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-versioning-aws.git?ref=v1.1.0"
 
   context   = module.this.context     # tf-label context (namespace/stage/name/...)
   bucket_id = module.bucket.bucket_id # REQUIRED — ID of the bucket to configure
